@@ -1,0 +1,10 @@
+<suite name="Demo1 suite" >
+  <test name="Default test" >
+  <groups>
+  <run>
+  <include name="smoke"/></run></groups>
+    <classes>
+      <class name="automationproject.automationdemo1.projecttestng"/>
+    </classes>
+  </test>
+</suite> 

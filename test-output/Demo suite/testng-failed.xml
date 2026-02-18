@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Demo suite]">
+  <test thread-count="5" name="Default test(failed)">
+    <classes>
+      <class name="automationproject.automationdemo1.projecttestng">
+        <methods>
+          <include name="checkbox1"/>
+          <include name="testmethod1"/>
+          <include name="sortedlists"/>
+          <include name="statictable"/>
+          <include name="launchbrowser"/>
+          <include name="colors"/>
+          <include name="shadowdom"/>
+          <include name="radio"/>
+          <include name="userinfo"/>
+          <include name="alert"/>
+          <include name="popupwindow"/>
+          <include name="uploadmultifile"/>
+          <include name="wikisearch"/>
+          <include name="aftertest"/>
+          <include name="dynamictable"/>
+          <include name="dropdown"/>
+          <include name="uploadfile"/>
+          <include name="switchtab"/>
+          <include name="testmethod"/>
+          <include name="form"/>
+          <include name="scrollingdropdown"/>
+          <include name="datepicker3"/>
+          <include name="mousehover"/>
+          <include name="datepicker2"/>
+          <include name="beforetest"/>
+          <include name="brokenlinks"/>
+          <include name="datepicker1"/>
+        </methods>
+      </class> <!-- automationproject.automationdemo1.projecttestng -->
+    </classes>
+  </test> <!-- Default test(failed) -->
+</suite> <!-- Failed suite [Demo suite] -->

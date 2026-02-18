@@ -1,0 +1,11 @@
+<suite name="Default suite">
+  <test  name="Default test">
+    <parameter name="browser" value="edge"/>
+    <classes>
+      <class name="automationproject.automationdemo1.testng"/>
+      
+      
+    </classes>
+  </test> <!-- Default test -->
+</suite> <!-- Default suite -->
+     

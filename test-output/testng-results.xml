@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="27" passed="25" failed="1" skipped="1">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-16T17:50:05 IST" name="Default suite" finished-at="2026-02-16T17:51:46 IST" duration-ms="101079">
+    <groups>
+      <group name="regression">
+        <method signature="projecttestng.launchbrowser()[pri:1, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" name="launchbrowser" class="automationproject.automationdemo1.projecttestng"/>
+        <method signature="projecttestng.navigatebrowser()[pri:1, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" name="navigatebrowser" class="automationproject.automationdemo1.projecttestng"/>
+        <method signature="projecttestng.uploadfile()[pri:11, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" name="uploadfile" class="automationproject.automationdemo1.projecttestng"/>
+        <method signature="projecttestng.dynamictable()[pri:13, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" name="dynamictable" class="automationproject.automationdemo1.projecttestng"/>
+        <method signature="projecttestng.alert()[pri:16, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" name="alert" class="automationproject.automationdemo1.projecttestng"/>
+        <method signature="projecttestng.switchtab()[pri:17, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" name="switchtab" class="automationproject.automationdemo1.projecttestng"/>
+        <method signature="projecttestng.popupwindow()[pri:18, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" name="popupwindow" class="automationproject.automationdemo1.projecttestng"/>
+        <method signature="projecttestng.statictable()[pri:12, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" name="statictable" class="automationproject.automationdemo1.projecttestng"/>
+      </group> <!-- regression -->
+      <group name="smoke">
+        <method signature="projecttestng.launchbrowser()[pri:1, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" name="launchbrowser" class="automationproject.automationdemo1.projecttestng"/>
+        <method signature="projecttestng.navigatebrowser()[pri:1, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" name="navigatebrowser" class="automationproject.automationdemo1.projecttestng"/>
+        <method signature="projecttestng.userinfo()[pri:2, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" name="userinfo" class="automationproject.automationdemo1.projecttestng"/>
+        <method signature="projecttestng.datepicker1()[pri:8, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" name="datepicker1" class="automationproject.automationdemo1.projecttestng"/>
+        <method signature="projecttestng.datepicker2()[pri:9, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" name="datepicker2" class="automationproject.automationdemo1.projecttestng"/>
+        <method signature="projecttestng.switchtab()[pri:17, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" name="switchtab" class="automationproject.automationdemo1.projecttestng"/>
+        <method signature="projecttestng.popupwindow()[pri:18, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" name="popupwindow" class="automationproject.automationdemo1.projecttestng"/>
+        <method signature="projecttestng.mousehover()[pri:19, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" name="mousehover" class="automationproject.automationdemo1.projecttestng"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2026-02-16T17:50:05 IST" name="Default test" finished-at="2026-02-16T17:51:46 IST" duration-ms="101079">
+      <class name="automationproject.automationdemo1.projecttestng">
+        <test-method is-config="true" signature="beforetest()[pri:0, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" started-at="2026-02-16T17:50:05 IST" name="beforetest" finished-at="2026-02-16T17:50:05 IST" duration-ms="8" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforetest -->
+        <test-method signature="launchbrowser()[pri:1, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" started-at="2026-02-16T17:50:05 IST" name="launchbrowser" finished-at="2026-02-16T17:50:06 IST" duration-ms="1434" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchbrowser -->
+        <test-method signature="navigatebrowser()[pri:1, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" started-at="2026-02-16T17:50:06 IST" name="navigatebrowser" finished-at="2026-02-16T17:50:09 IST" duration-ms="2760" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- navigatebrowser -->
+        <test-method signature="userinfo()[pri:2, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" started-at="2026-02-16T17:50:09 IST" name="userinfo" finished-at="2026-02-16T17:50:09 IST" duration-ms="328" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- userinfo -->
+        <test-method signature="radio()[pri:3, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" started-at="2026-02-16T17:50:09 IST" name="radio" finished-at="2026-02-16T17:50:09 IST" duration-ms="105" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- radio -->
+        <test-method signature="checkbox1()[pri:4, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" started-at="2026-02-16T17:50:09 IST" name="checkbox1" finished-at="2026-02-16T17:50:10 IST" duration-ms="596" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkbox1 -->
+        <test-method signature="dropdown()[pri:5, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" started-at="2026-02-16T17:50:10 IST" name="dropdown" finished-at="2026-02-16T17:50:10 IST" duration-ms="96" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dropdown -->
+        <test-method signature="colors()[pri:6, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" started-at="2026-02-16T17:50:10 IST" name="colors" finished-at="2026-02-16T17:50:10 IST" duration-ms="170" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- colors -->
+        <test-method signature="sortedlists()[pri:7, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" started-at="2026-02-16T17:50:10 IST" name="sortedlists" finished-at="2026-02-16T17:50:10 IST" duration-ms="33" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sortedlists -->
+        <test-method signature="datepicker1()[pri:8, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" started-at="2026-02-16T17:50:10 IST" name="datepicker1" finished-at="2026-02-16T17:50:10 IST" duration-ms="94" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- datepicker1 -->
+        <test-method signature="datepicker2()[pri:9, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" started-at="2026-02-16T17:50:10 IST" name="datepicker2" finished-at="2026-02-16T17:50:11 IST" duration-ms="410" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- datepicker2 -->
+        <test-method signature="datepicker3()[pri:10, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" started-at="2026-02-16T17:50:11 IST" name="datepicker3" finished-at="2026-02-16T17:50:11 IST" duration-ms="186" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- datepicker3 -->
+        <test-method signature="uploadfile()[pri:11, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" started-at="2026-02-16T17:50:11 IST" name="uploadfile" finished-at="2026-02-16T17:50:11 IST" duration-ms="110" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- uploadfile -->
+        <test-method signature="statictable()[pri:12, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" started-at="2026-02-16T17:50:11 IST" name="statictable" finished-at="2026-02-16T17:50:11 IST" duration-ms="53" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- statictable -->
+        <test-method signature="uploadmultifile()[pri:12, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" started-at="2026-02-16T17:50:11 IST" name="uploadmultifile" finished-at="2026-02-16T17:50:11 IST" duration-ms="131" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- uploadmultifile -->
+        <test-method signature="dynamictable()[pri:13, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" started-at="2026-02-16T17:50:11 IST" name="dynamictable" finished-at="2026-02-16T17:50:11 IST" duration-ms="28" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dynamictable -->
+        <test-method signature="wikisearch()[pri:15, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" started-at="2026-02-16T17:50:11 IST" name="wikisearch" finished-at="2026-02-16T17:50:18 IST" duration-ms="6465" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- wikisearch -->
+        <test-method signature="alert()[pri:16, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" started-at="2026-02-16T17:50:18 IST" name="alert" finished-at="2026-02-16T17:50:24 IST" duration-ms="6326" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- alert -->
+        <test-method signature="switchtab()[pri:17, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" started-at="2026-02-16T17:50:24 IST" name="switchtab" finished-at="2026-02-16T17:50:26 IST" duration-ms="2268" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- switchtab -->
+        <test-method signature="switchtab()[pri:17, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" started-at="2026-02-16T17:50:26 IST" name="switchtab" finished-at="2026-02-16T17:50:28 IST" duration-ms="2237" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- switchtab -->
+        <test-method signature="popupwindow()[pri:18, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" started-at="2026-02-16T17:50:28 IST" name="popupwindow" finished-at="2026-02-16T17:50:33 IST" duration-ms="4398" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- popupwindow -->
+        <test-method signature="mousehover()[pri:19, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" started-at="2026-02-16T17:50:33 IST" name="mousehover" finished-at="2026-02-16T17:50:42 IST" duration-ms="9129" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mousehover -->
+        <test-method signature="form()[pri:14, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" started-at="2026-02-16T17:50:42 IST" name="form" depends-on-groups="smoke" finished-at="2026-02-16T17:50:42 IST" duration-ms="187" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- form -->
+        <test-method signature="scrollingdropdown()[pri:20, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" started-at="2026-02-16T17:50:42 IST" name="scrollingdropdown" finished-at="2026-02-16T17:50:42 IST" duration-ms="182" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- scrollingdropdown -->
+        <test-method signature="brokenlinks()[pri:21, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" started-at="2026-02-16T17:50:42 IST" name="brokenlinks" finished-at="2026-02-16T17:51:45 IST" duration-ms="63125" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- brokenlinks -->
+        <test-method signature="shadowdom()[pri:22, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" started-at="2026-02-16T17:51:45 IST" name="shadowdom" finished-at="2026-02-16T17:51:46 IST" duration-ms="106" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shadowdom -->
+        <test-method signature="testmethod()[pri:22, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" started-at="2026-02-16T17:51:46 IST" name="testmethod" finished-at="2026-02-16T17:51:46 IST" depends-on-methods="automationproject.automationdemo1.projecttestng.launchbrowser" duration-ms="4" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: null
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.fail(Assert.java:116)
+at automationproject.automationdemo1.projecttestng.testmethod(projecttestng.java:408)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testmethod -->
+        <test-method signature="testmethod1()[pri:22, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" started-at="2026-02-16T17:51:46 IST" name="testmethod1" finished-at="2026-02-16T17:51:46 IST" depends-on-methods="automationproject.automationdemo1.projecttestng.testmethod" duration-ms="0" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method automationproject.automationdemo1.projecttestng.testmethod1() on instance automationproject.automationdemo1.projecttestng@1fa121e2 depends on not successfully finished methods 
+[automationproject.automationdemo1.projecttestng.testmethod() on instance automationproject.automationdemo1.projecttestng@1fa121e2]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method automationproject.automationdemo1.projecttestng.testmethod1() on instance automationproject.automationdemo1.projecttestng@1fa121e2 depends on not successfully finished methods 
+[automationproject.automationdemo1.projecttestng.testmethod() on instance automationproject.automationdemo1.projecttestng@1fa121e2]
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testmethod1 -->
+        <test-method is-config="true" signature="aftertest()[pri:0, instance:automationproject.automationdemo1.projecttestng@1fa121e2]" started-at="2026-02-16T17:51:46 IST" name="aftertest" finished-at="2026-02-16T17:51:46 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftertest -->
+      </class> <!-- automationproject.automationdemo1.projecttestng -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

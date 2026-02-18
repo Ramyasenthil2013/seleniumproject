@@ -1,0 +1,8 @@
+<suite name="Demo suite" >
+  <test name="Default test" >
+    <classes>
+      <class name="automationproject.automationdemo1.projecttestng"/>
+    </classes>
+  </test> <!-- Default test -->
+</suite> <!-- Default suite -->
+            
