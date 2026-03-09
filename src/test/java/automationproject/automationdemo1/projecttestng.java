@@ -2,6 +2,7 @@ package automationproject.automationdemo1;
 
 import java.io.IOException;
 
+
 import java.net.HttpURLConnection;
 import java.net.URL;
 import java.time.Duration;
@@ -19,7 +20,9 @@ import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.interactions.Actions;
+import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.Select;
+import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.Assert;
 import org.testng.annotations.AfterTest;
 import org.testng.annotations.BeforeTest;
@@ -41,6 +44,8 @@ public class projecttestng {
 		System.out.println("Test Completed");
 		
 	}
+	
+	//Browser Launching
 	@Test(priority=1, groups= {"smoke","regression"})
 	public void launchbrowser()
 	{
@@ -48,6 +53,7 @@ public class projecttestng {
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(3));
 	}
 	
+	//Browser Navigation
 	@Test(priority=1, groups= {"smoke","regression"})
 	public void navigatebrowser()
 	{
@@ -55,6 +61,7 @@ public class projecttestng {
 		driver.get("https://testautomationpractice.blogspot.com/");		
 	}
 	
+	//User Details
 	@Test(priority=2, groups="smoke")
 	public void userinfo()
 	{
@@ -64,6 +71,7 @@ public class projecttestng {
 		driver.findElement(By.id("textarea")).sendKeys("Saravanampatti");
 	}
 	
+	//Radio Button
 	@Test(priority=3)
 	public void radio()
 	{
@@ -71,7 +79,7 @@ public class projecttestng {
 	}
 	
 	
-	
+	//Check Box
 	@Test(priority=4)
 	public void checkbox1()
 	{
@@ -95,6 +103,8 @@ public class projecttestng {
 			  }	
 		     }
 		}
+	
+	//Static Dropdown menu
 	@Test(priority=5)
 	public void dropdown()
 	{
@@ -103,6 +113,7 @@ public class projecttestng {
 		s1.selectByValue("india");
 	}
 	
+	//Colors dropdown
 	@Test(priority=6)
 	public void colors()
 	{
@@ -111,6 +122,8 @@ public class projecttestng {
 		s1.selectByIndex(5);
 	
 	}
+	
+	//List Sorting
 	@Test(priority=7)
 	public void sortedlists()
 	{
@@ -134,6 +147,7 @@ public class projecttestng {
 		}
 	}
 	
+	//Date Selection
 	@Test(priority=8, groups="smoke")
 	public void datepicker1()
 	{
@@ -141,12 +155,14 @@ public class projecttestng {
 		date1.sendKeys("07/28/1990",Keys.ESCAPE);
 	}
 	
-	
+	//Date Selection
 	@Test(priority=9, groups="smoke")
 	public void datepicker2()
 	{
+		 
 		WebElement date2=driver.findElement(By.id("txtDate"));
-		date2.click();
+        WebDriverWait wait=new WebDriverWait(driver,Duration.ofSeconds(4));
+		wait.until(ExpectedConditions.elementToBeClickable(date2)).click();
 		
 		WebElement month=driver.findElement(By.className("ui-datepicker-month"));
 		Select s1=new Select(month);
@@ -157,10 +173,11 @@ public class projecttestng {
 		s2.selectByValue("2025");
 		
 		WebElement day=driver.findElement(By.xpath("//table[@class=\"ui-datepicker-calendar\"]/tbody/tr/td[4]/a"));
-		day.click();
+		wait.until(ExpectedConditions.elementToBeClickable(day)).click();
 
 	}
 		
+	//Date Selection
 	@Test(priority=10)
 	public void datepicker3()
 	{
@@ -175,6 +192,7 @@ public class projecttestng {
 
 	}
 	
+	//File Upload
 	@Test(priority=11,groups="regression")
 	public void uploadfile()
 	{
@@ -185,6 +203,7 @@ public class projecttestng {
 		upload.click();
 	}
 	
+	//Multiple file upload
 	@Test(priority=12)
 	public void uploadmultifile()
 	{
@@ -198,6 +217,7 @@ public class projecttestng {
 		upload.click();
 	}
 	
+	//WebTable
 	@Test(priority=12,groups="regression")
 	public void statictable()
 	{
@@ -209,6 +229,7 @@ public class projecttestng {
 		}
 	}
 	
+	//Dynamic WebTable
 	@Test(priority=13,groups="regression")
 	public void dynamictable()
 	{
@@ -221,6 +242,7 @@ public class projecttestng {
 		}
 	}
 	
+	//Form Filling
 	@Test(priority=14, dependsOnGroups="smoke")
 	public void form()
 	{
@@ -230,6 +252,7 @@ public class projecttestng {
 		driver.findElement(By.id("btn1")).click();
 	}
 	
+	//Web Search
 	@Test(priority=15)
 	public void wikisearch() throws InterruptedException
 	{
@@ -264,6 +287,7 @@ public class projecttestng {
 		
 	}
 	
+	//Alert
 	@Test(priority=16, groups="regression")
 	public void alert() throws InterruptedException
 	{
@@ -288,6 +312,7 @@ public class projecttestng {
 
 	}
 	
+	//Alert
 	@Test(priority=17,groups={"smoke","regression"}, invocationCount=2)
 	public void switchtab() throws InterruptedException
 	{
@@ -307,6 +332,7 @@ public class projecttestng {
 		}
 	}
 	
+	//Alert
 	@Test(priority=18,groups={"smoke","regression"})
 	public void popupwindow() throws InterruptedException
 	{
@@ -326,6 +352,7 @@ public class projecttestng {
 		}
 	}
 	
+	//Actions class
 	@Test(priority=19, groups="smoke")
 	public void mousehover() throws InterruptedException
 	{
@@ -351,6 +378,7 @@ public class projecttestng {
 		Thread.sleep(2000);
 	}
 	
+	//Scrolling
 	@Test(priority=20)
 	public void scrollingdropdown()
 	{
@@ -361,6 +389,7 @@ public class projecttestng {
 		dropdown.click();
 	}
 	
+	//Broken Links
 	@Test(priority=21)
 	public void brokenlinks() throws IOException 
 	{
@@ -390,6 +419,7 @@ public class projecttestng {
 		}
 	}
 	
+	//Shadow Dom
 	@Test(priority=22)
 	public void shadowdom()
 	{
@@ -402,13 +432,14 @@ public class projecttestng {
 		
 	}
 	
+	//Test Fail
 	@Test(priority=22, dependsOnMethods="launchbrowser")
 	public void testmethod()
 	{
 		Assert.fail();
 	}
 	
-	
+	//Test Skip 
 	@Test(priority=22,dependsOnMethods="testmethod")
 	public void testmethod1()
 	{

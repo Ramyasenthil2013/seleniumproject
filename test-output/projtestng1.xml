@@ -3,6 +3,6 @@
     <classes>
       <class name="automationproject.automationdemo1.projecttestng"/>
     </classes>
-  </test> <!-- Default test -->
-</suite> <!-- Default suite -->
+  </test> 
+</suite> 
             

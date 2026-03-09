@@ -1,17 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
+<suite name="Failed suite [Demo1 suite]">
   <test thread-count="5" name="Default test(failed)">
+    <groups>
+      <run>
+        <include name="smoke"/>
+      </run>
+    </groups>
     <classes>
       <class name="automationproject.automationdemo1.projecttestng">
         <methods>
-          <include name="aftertest"/>
-          <include name="testmethod"/>
-          <include name="testmethod1"/>
-          <include name="launchbrowser"/>
-          <include name="beforetest"/>
+          <include name="switchtab"/>
+          <include name="popupwindow"/>
+          <include name="mousehover"/>
         </methods>
       </class> <!-- automationproject.automationdemo1.projecttestng -->
     </classes>
   </test> <!-- Default test(failed) -->
-</suite> <!-- Failed suite [Default suite] -->
+</suite> <!-- Failed suite [Demo1 suite] -->

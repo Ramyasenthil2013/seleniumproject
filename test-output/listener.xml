@@ -1,0 +1,8 @@
+<suite name="Demo suite">
+<Listener class-name="listenersclass.class"/>
+<test  name="Default test">
+<classes>
+      <class name="automationproject.automationdemo1.testngclass"/>
+</classes>
+</test>
+</suite> 

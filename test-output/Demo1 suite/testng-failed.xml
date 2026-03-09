@@ -10,13 +10,9 @@
     <classes>
       <class name="automationproject.automationdemo1.projecttestng">
         <methods>
-          <include name="userinfo"/>
           <include name="switchtab"/>
           <include name="popupwindow"/>
           <include name="mousehover"/>
-          <include name="datepicker2"/>
-          <include name="brokenlinks"/>
-          <include name="datepicker1"/>
         </methods>
       </class> <!-- automationproject.automationdemo1.projecttestng -->
     </classes>
